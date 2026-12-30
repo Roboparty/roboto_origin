@@ -136,7 +136,7 @@ git push origin feature/your-feature-name
 
 ## 获取帮助
 
-- **QQ群：** 1078670917
+- **QQ群：** 677469689
 - **邮箱：** tech@roboparty.com
 - **GitHub Issues：** 在相应的子仓库中提问
 

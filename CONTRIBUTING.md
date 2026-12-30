@@ -136,7 +136,7 @@ For detailed community guidelines, please refer to our [Code of Conduct](CODE_OF
 
 ## Getting Help
 
-- **QQ Group:** 1078670917
+- **QQ Group:** 677469689
 - **Email:** tech@roboparty.com
 - **GitHub Issues:** Post in the appropriate sub-repository
 

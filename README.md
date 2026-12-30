@@ -28,11 +28,11 @@ In the future, we will gradually add the motion control algorithms implemented o
 
 ## Community
 
-**QQ Group:** 546376843
+**QQ Group:** 677469689
 
 <table>
   <tr>
-    <td><img src="assets/qqqrcode.jpg" alt="QQ Group QR Code" width="200"/></td>
+    <td><img src="assets/qq-group-qrcode.jpg" alt="QQ Group QR Code" width="200"/></td>
   </tr>
   <tr>
     <td align="center"><b>QQ Group</b></td>

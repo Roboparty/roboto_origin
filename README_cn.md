@@ -26,11 +26,11 @@
 
 ## 交流群
 
-**QQ群：** 546376843
+**QQ群：** 677469689
 
 <table>
   <tr>
-    <td><img src="assets/qqqrcode.jpg" alt="QQ群二维码" width="200"/></td>
+    <td><img src="assets/qq-group-qrcode.jpg" alt="QQ群二维码" width="200"/></td>
   </tr>
   <tr>
     <td align="center"><b>QQ群</b></td>
